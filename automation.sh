@@ -5,3 +5,9 @@
     * Tag creation and deletion
     * Add files and commit changes
     * List commit and check detailed info about commits
+* Administration of GitHub PART-2:
+--------------------------------------------------------------------------------------------------------------
+* Stash
+* Revert
+* Reset
+* Clean
